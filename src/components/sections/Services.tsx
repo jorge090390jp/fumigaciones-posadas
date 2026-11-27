@@ -66,10 +66,10 @@ export const Services = () => {
     <section id="servicios" aria-labelledby="services-title" className="bg-navy-900 py-20 text-white md:py-28">
       <div className="mx-auto max-w-7xl px-5 md:px-8">
         <h2 id="services-title" className="font-display max-w-3xl text-5xl leading-[1.02] font-black uppercase md:text-6xl lg:text-7xl">
-          Un tratamiento distinto para tu casa, tu negocio o tu planta
+          Fumigamos tu casa, tu negocio o tu empresa
         </h2>
         <p className="mt-6 max-w-xl text-lg leading-relaxed text-navy-100">
-          Cambian el producto, el horario y los documentos que te entregamos.
+          Usamos el producto adecuado para cada espacio y trabajamos sin interrumpir tu rutina ni tu operación.
         </p>
 
         <ul className="mt-12 flex flex-col gap-4 md:mt-16 lg:h-144 lg:flex-row lg:gap-3">

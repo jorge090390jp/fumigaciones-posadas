@@ -1,6 +1,7 @@
 import { Header } from "@/components/layout/Header";
 import { Comparison } from "@/components/sections/Comparison";
 import { Compliance } from "@/components/sections/Compliance";
+import { Coverage } from "@/components/sections/Coverage";
 import { Hero } from "@/components/sections/Hero";
 import { Pests } from "@/components/sections/Pests";
 import { Process } from "@/components/sections/Process";
@@ -20,6 +21,7 @@ export default function Home() {
         <Comparison />
         <Compliance />
         <Process />
+        <Coverage />
       </main>
     </>
   );
