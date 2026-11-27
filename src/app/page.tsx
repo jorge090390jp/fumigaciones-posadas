@@ -1,5 +1,6 @@
 import { Header } from "@/components/layout/Header";
 import { Hero } from "@/components/sections/Hero";
+import { Pests } from "@/components/sections/Pests";
 import { QuoteWizard } from "@/components/sections/QuoteWizard";
 
 
@@ -10,6 +11,7 @@ export default function Home() {
       <main className="flex-1">
         <Hero />
         <QuoteWizard />
+        <Pests />
       </main>
     </>
   );
