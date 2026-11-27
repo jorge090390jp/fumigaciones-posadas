@@ -1,1 +1,111 @@
 @import "tailwindcss";
+
+@import "tailwindcss";
+
+@theme {
+  /* Brand navy: dominant field color */
+  --color-navy-950: #0e1b33;
+  --color-navy-900: #142646;
+  --color-navy-800: #1b3360;
+  --color-navy-700: #24427a;
+  --color-navy-200: #afc0da;
+  --color-navy-100: #e6ecf5;
+
+  /* Neutrals tinted toward navy */
+  --color-paper: #ffffff;
+  --color-mist: #f2f4f7;
+  --color-ink: #0f1a2e;
+  --color-ink-muted: #4a5874;
+  --color-line: #d7dde8;
+
+  /* Single accent: brand green (buttons and small details only) */
+  --color-accent: #3fa34d;
+  --color-accent-hover: #4bb85a;
+  --color-accent-ink: #2b7d38;
+
+  /* Logo target red: interaction detail only, never large fields */
+  --color-target: #e32a2a;
+
+  --font-display: var(--font-shoulders), "Arial Narrow", sans-serif;
+  --font-heading: var(--font-shoulders), "Arial Narrow", sans-serif;
+  --font-sans: var(--font-onest), system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 6rem;
+  }
+
+  body {
+    background-color: var(--color-paper);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+  }
+
+  ::selection {
+    background-color: var(--color-accent);
+    color: var(--color-navy-950);
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--color-accent);
+    outline-offset: 3px;
+  }
+}
+
+/* Mask reveal: text rises from behind a mask, like paint pulled through a stencil */
+@keyframes mask-rise {
+  from {
+    clip-path: polygon(-5% 100%, 105% 100%, 105% 110%, -5% 110%);
+    transform: translateY(0.35em);
+  }
+  to {
+    clip-path: polygon(-5% -40%, 105% -40%, 105% 110%, -5% 110%);
+    transform: translateY(0);
+  }
+}
+
+@keyframes settle-in {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes photo-settle {
+  from {
+    transform: scale(1.08);
+  }
+  to {
+    transform: scale(1);
+  }
+}
+
+@utility animate-mask-rise {
+  animation: mask-rise 0.9s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@utility animate-settle-in {
+  animation: settle-in 0.7s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@utility animate-photo-settle {
+  animation: photo-settle 1.6s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .animate-mask-rise,
+  .animate-settle-in,
+  .animate-photo-settle {
+    animation: none;
+  }
+}
