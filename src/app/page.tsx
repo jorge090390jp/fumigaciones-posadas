@@ -1,4 +1,5 @@
 import { Header } from "@/components/layout/Header";
+import { Comparison } from "@/components/sections/Comparison";
 import { Hero } from "@/components/sections/Hero";
 import { Pests } from "@/components/sections/Pests";
 import { QuoteWizard } from "@/components/sections/QuoteWizard";
@@ -14,6 +15,7 @@ export default function Home() {
         <QuoteWizard />
         <Pests />
         <Services />
+        <Comparison />
       </main>
     </>
   );
