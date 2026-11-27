@@ -1,5 +1,6 @@
 import { Footer } from "@/components/layout/Footer";
 import { Header } from "@/components/layout/Header";
+import { WhatsAppFloat } from "@/components/layout/WhatsAppFloat";
 import { Comparison } from "@/components/sections/Comparison";
 import { Compliance } from "@/components/sections/Compliance";
 import { Coverage } from "@/components/sections/Coverage";
@@ -31,6 +32,7 @@ export default function Home() {
         <FinalCta />
       </main>
       <Footer />
+      <WhatsAppFloat />
     </>
   );
 }
