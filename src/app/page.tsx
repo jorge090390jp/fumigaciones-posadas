@@ -1,3 +1,4 @@
+import { Footer } from "@/components/layout/Footer";
 import { Header } from "@/components/layout/Header";
 import { Comparison } from "@/components/sections/Comparison";
 import { Compliance } from "@/components/sections/Compliance";
@@ -29,6 +30,7 @@ export default function Home() {
         <Faq />
         <FinalCta />
       </main>
+      <Footer />
     </>
   );
 }
