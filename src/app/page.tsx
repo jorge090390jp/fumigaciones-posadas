@@ -3,6 +3,7 @@ import { Comparison } from "@/components/sections/Comparison";
 import { Compliance } from "@/components/sections/Compliance";
 import { Hero } from "@/components/sections/Hero";
 import { Pests } from "@/components/sections/Pests";
+import { Process } from "@/components/sections/Process";
 import { QuoteWizard } from "@/components/sections/QuoteWizard";
 import { Services } from "@/components/sections/Services";
 
@@ -18,6 +19,7 @@ export default function Home() {
         <Services />
         <Comparison />
         <Compliance />
+        <Process />
       </main>
     </>
   );
