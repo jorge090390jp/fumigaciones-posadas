@@ -2,6 +2,7 @@ import { Header } from "@/components/layout/Header";
 import { Hero } from "@/components/sections/Hero";
 import { Pests } from "@/components/sections/Pests";
 import { QuoteWizard } from "@/components/sections/QuoteWizard";
+import { Services } from "@/components/sections/Services";
 
 
 export default function Home() {
@@ -12,6 +13,7 @@ export default function Home() {
         <Hero />
         <QuoteWizard />
         <Pests />
+        <Services />
       </main>
     </>
   );
