@@ -37,7 +37,7 @@ export const config: SiteConfig = {
   phoneDisplay: "81 3577 1631",
   whatsapp: "5218135771631",
   whatsappMessage: "Hola, quiero agendar mi inspección.",
-  email: "info@fumigacionesposadas.com.mx",
+  email: "info@fumigacionesposadas.com",
   address: "Monterrey y Área Metropolitana, NL",
   serviceArea: [
     "Monterrey",
