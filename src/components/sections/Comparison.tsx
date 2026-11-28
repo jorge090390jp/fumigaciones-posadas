@@ -45,7 +45,7 @@ export const Comparison = () => {
           <p className="mt-5 max-w-md text-lg leading-relaxed text-ink-muted">Lo que te entregamos y lo que no vas a tener que aguantar.</p>
           <ButtonLink href={buildWhatsAppUrl()} external size="lg" className="mt-8 text-center leading-snug">
             <FaWhatsapp aria-hidden="true" className="size-6 shrink-0" />
-            Pedir inspección por WhatsApp
+            Pedir cotización por WhatsApp
           </ButtonLink>
         </div>
 

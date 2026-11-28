@@ -74,7 +74,7 @@ export const Pests = () => {
                     <p className={`mt-2 text-navy-100 ${isFeatured ? "max-w-sm text-base md:text-lg" : "text-sm md:text-base"}`}>{pest.sign}</p>
                     
                     <span className="mt-3 inline-flex items-center gap-1 text-sm font-semibold text-accent">
-                      Pedir inspección
+                      Pedir cotización
                       <PiArrowUpRight aria-hidden="true" className="size-4 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
                     </span>
                   </div>
@@ -91,7 +91,7 @@ export const Pests = () => {
           </p>
           <ButtonLink href={buildWhatsAppUrl()} external size="lg">
             <FaWhatsapp aria-hidden="true" className="size-6" />
-            ¿No sabes cuál es? Pide tu inspección
+            ¿No sabes cuál es? Pide tu cotización
           </ButtonLink>
         </div>
       </div>

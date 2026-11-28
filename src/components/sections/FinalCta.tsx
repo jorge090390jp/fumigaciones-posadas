@@ -20,7 +20,7 @@ export const FinalCta = () => {
 
           <ButtonLink href={whatsappUrl} external size="lg" className="mt-9 text-center leading-snug">
             <FaWhatsapp aria-hidden="true" className="size-6 shrink-0" />
-            Pedir inspección por WhatsApp
+            Pedir cotización por WhatsApp
           </ButtonLink>
 
           <dl className="mt-10 grid gap-6 border-t border-white/10 pt-8 sm:grid-cols-2">

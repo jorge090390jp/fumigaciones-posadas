@@ -114,7 +114,7 @@ export const Services = () => {
                         className="mt-6 inline-flex h-11 items-center gap-2 rounded-full bg-accent px-5 text-[0.95rem] font-semibold whitespace-nowrap text-navy-950 transition-colors hover:bg-accent-hover"
                       >
                         <FaWhatsapp aria-hidden="true" className="size-5" />
-                        Solicitar inspección
+                        Solicitar cotización
                       </a>
                     </div>
                   </div>

@@ -34,7 +34,7 @@ export const Compliance = () => {
           <p className="mt-6 max-w-md text-lg leading-relaxed text-navy-100">Para restaurantes, plantas y empresas que necesitan comprobar el control de plagas.</p>
           <ButtonLink href={buildWhatsAppUrl("Hola, quiero agendar mi inspección para mi empresa.")} external size="lg" className="mt-9 text-center leading-snug">
             <FaWhatsapp aria-hidden="true" className="size-6 shrink-0" />
-            Pedir inspección por WhatsApp
+            Pedir cotización por WhatsApp
           </ButtonLink>
         </div>
 

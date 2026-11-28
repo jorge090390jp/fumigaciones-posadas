@@ -41,7 +41,7 @@ export const Hero = () => {
           <div className="animate-settle-in mt-8 flex flex-col gap-4 [animation-delay:520ms] sm:flex-row sm:flex-wrap sm:items-center sm:gap-x-7">
             <ButtonLink href={buildWhatsAppUrl()} external size="lg" className="text-center leading-snug sm:whitespace-nowrap">
               <FaWhatsapp aria-hidden="true" className="size-6" />
-              Pedir inspección por WhatsApp
+              Pedir cotización por WhatsApp
             </ButtonLink>
           </div>
         </div>

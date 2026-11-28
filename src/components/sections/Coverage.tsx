@@ -116,7 +116,7 @@ export const Coverage = () => {
 
           <ButtonLink href={buildWhatsAppUrl(message)} external size="lg" className="mt-9 text-center leading-snug">
             <FaWhatsapp aria-hidden="true" className="size-6 shrink-0" />
-            <span aria-live="polite">{selectedArea ? `Solicitar inspección en ${selectedArea}` : "Pedir inspección por WhatsApp"}</span>
+            <span aria-live="polite">{selectedArea ? `Solicitar cotización en ${selectedArea}` : "Pedir cotización por WhatsApp"}</span>
           </ButtonLink>
 
           <p className="mt-6 text-sm text-navy-200">¿Estás en otro estado o fuera de N.L.? Escríbenos y lo revisamos.</p>

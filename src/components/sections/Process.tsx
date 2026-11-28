@@ -35,7 +35,7 @@ export const Process = () => {
           </h2>
           <ButtonLink href={buildWhatsAppUrl()} external size="lg" className="shrink-0 text-center leading-snug">
             <FaWhatsapp aria-hidden="true" className="size-6 shrink-0" />
-            Pedir inspección por WhatsApp
+            Pedir cotización por WhatsApp
           </ButtonLink>
         </div>
 
